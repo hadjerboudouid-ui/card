@@ -1,0 +1,68 @@
+.img-container {
+  position: relative;
+  width: 300px; /* or whatever you need */
+}
+
+.bg {
+  width: 100%;
+  display: block;
+}
+
+.top {
+  position: absolute;
+  top: 67px;
+  left: 20px;
+  width: 270px;
+  z-index: 2;
+  animation: upDown 8s steps(1, end) infinite;
+}
+
+@keyframes upDown {
+  16% {
+    transform: translateY(-50px);
+  }
+  16% {
+    transform: translateY(-50px);
+  }
+  30% {
+    transform: translateY(-100px);
+  }
+  30% {
+    transform: translateY(-100px);
+  }
+  46% {
+    transform: translateY(-140px);
+  }
+  46% {
+    transform: translateY(-140px);
+  }
+  62% {
+    transform: translateY(-100px);
+  }
+  62% {
+    transform: translateY(-100px);
+  }
+  78% {
+    transform: translateY(-50px);
+  }
+  78% {
+    transform: translateY(-50px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.text {
+  position: absolute;
+  top: 300px;
+  left: -10px;
+  font-size: 13px;
+  color: rgb(25, 52, 131);
+  font-family: "roboto", sans-serif;
+  transform: rotate(90deg);
+  z-index: 3;
+}
